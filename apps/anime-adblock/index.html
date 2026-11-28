@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anime Adblock | RoninDesignz</title>
+<meta name="description" content="A browser extension for Chrome, Edge and Brave that blocks ads, pop-unders and ad banners on anime streaming sites, and fetches new ad lists by itself every day.">
+<meta property="og:title" content="Anime Adblock">
+<meta property="og:description" content="A browser extension for Chrome, Edge and Brave that blocks ads, pop-unders and ad banners on anime streaming sites, and fetches new ad lists by itself every day.">
+<meta property="og:image" content="https://ronin-op06.github.io/img/anime-adblock.png">
+<meta name="theme-color" content="#0a0a0f">
+<link rel="icon" type="image/png" href="/img/anime-adblock.png">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img src="/img/ronindesignz.svg" alt="">
+    <a class="brand" href="/">RoninDesignz</a>
+    <nav aria-label="Site"><a href="/">Projects</a><a href="/apps/">Apps</a></nav>
+  </header>
+
+  <main class="product adblock">
+    <div class="about">
+      <div class="title">
+        <img src="/img/anime-adblock.png" alt="">
+        <div>
+          <h1>Anime Adblock</h1>
+          <p class="meta">An ad blocker for Chrome, Edge and Brave</p>
+        </div>
+      </div>
+      <p class="lead">Watch anime without the ads. It stops the tabs that open when you press play, hides ad banners and blocks ad networks. Every day it downloads the newest ad lists, so it keeps up with new ads.</p>
+
+      <!-- A new version: rebuild ~/Desktop/anime-adblock.zip, copy it here as AnimeAdblock.zip, update the SHA-256 below, then ./deploy.sh. -->
+      <a class="get big" href="/downloads/AnimeAdblock.zip" download>Download for Chrome</a>
+      <p class="meta under">Version 1.4.1, 22 KB zip. Also works in Microsoft Edge and Brave, on Windows, Mac and Linux.</p>
+
+      <h2>What it does</h2>
+      <ul class="plain">
+        <li><b>You stay on the site:</b> on anime sites, nothing can open an ad tab or send you somewhere else, even if you click an invisible ad laid over the video. Links and sign-in windows for Discord, Google, Reddit, X, Telegram, MyAnimeList and AniList still work, and so do captchas, comments and donation links. To open any other outside link on purpose, Cmd-click it (Ctrl-click on Windows).</li>
+        <li><b>Blocks about 57,000 ad and scam domains</b> on every site, using EasyList, uBlock Origin's lists and Peter Lowe's list.</li>
+        <li><b>Hides ad boxes</b> on the page, so the video and episode list are all that's left. The site's own menus and headers stay.</li>
+        <li><b>Players keep playing:</b> video players that check for ad blocking and refuse to play are let through automatically.</li>
+        <li><b>Block anything yourself:</b> right-click an ad and choose <b>Block this element</b>. It stays blocked on that site. To undo, right-click and choose <b>Unblock everything I blocked on this site</b>.</li>
+        <li><b>Stays current by itself:</b> downloads the newest lists once a day. If you're offline, it keeps using the last lists it downloaded.</li>
+      </ul>
+
+      <h2>Installing it</h2>
+      <p class="note">Browsers only allow one-click installs from their own stores, so you install this yourself. It takes about a minute, and there's a guide inside the download.</p>
+      <ol class="plain">
+        <li>Click <b>Download for Chrome</b>, then unzip the file. Move the <b>Anime Adblock</b> folder somewhere it can stay, such as Documents. Deleting it later removes the extension.</li>
+        <li>Type <code>chrome://extensions</code> in the address bar and press Enter. In Edge, type <code>edge://extensions</code>. In Brave, type <code>brave://extensions</code>.</li>
+        <li>Turn on <b>Developer mode</b> with the switch in the top-right corner (on the left in Edge).</li>
+        <li>Click <b>Load unpacked</b> and choose the <b>Anime Adblock</b> folder.</li>
+        <li>Optional: click the puzzle-piece icon in the toolbar and pin it.</li>
+      </ol>
+
+      <h2>Updating it</h2>
+      <p class="meta">The ad lists update by themselves, but the extension doesn't. To get a new version, download it again, unzip it and copy the files over your existing <b>Anime Adblock</b> folder. Then click the reload arrow on Anime Adblock on the extensions page. Use the same folder, not a new one, so the things you blocked yourself are kept.</p>
+
+      <h2>What's new</h2>
+      <ul class="plain">
+        <li><b>1.4.1:</b> Fixes ad boxes on animepahe that 1.4 let through: ads served from the site's own address are hidden again.</li>
+        <li><b>1.4:</b> Discord, sign-in windows, captchas, comments, social and tracker links work on anime sites again. Site headers and footers are no longer mistaken for ads.</li>
+        <li><b>1.3:</b> Players that refuse to play when they detect protection, such as animekai's, play again.</li>
+      </ul>
+
+      <h2>Permissions</h2>
+      <p class="meta">The extension asks to read every site because the ads load from many different sites. It doesn't collect or send any of your data. The only thing it ever downloads is the public ad lists. If a site you use isn't treated as an anime site, so its pop-ups aren't blocked, add its name to <code>nopopups.js</code> in the folder.</p>
+
+      <h2>Removing it</h2>
+      <p class="meta">On the extensions page, click <b>Remove</b> on Anime Adblock, then delete the folder.</p>
+
+      <h2>Checking the file</h2>
+      <p class="meta">If you want to be sure the download is the one published here, compare its SHA-256:</p>
+      <p class="hash"><code>5232eb384e7641be5363c9131e8210e14b19e9a205527eb9d485520ddba3cf11</code></p>
+    </div>
+  </main>
+
+  <footer>&copy; 2026 RoninDesignz, Cape Town. The ad lists are the free, community-maintained EasyList, uBlock Origin and Peter Lowe lists.</footer>
+</div>
+</body>
+</html>

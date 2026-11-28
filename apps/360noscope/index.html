@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>360NoScope | RoninDesignz</title>
+<meta name="description" content="Turn an Arduino Mega into a USB oscilloscope, signal generator and multimeter, with a Mac app and an Android app. Free.">
+<meta name="theme-color" content="#0a0a0f">
+<meta property="og:title" content="360NoScope">
+<meta property="og:description" content="Turn an Arduino Mega into a USB oscilloscope, signal generator and multimeter, with a Mac app and an Android app. Free.">
+<meta property="og:image" content="https://ronin-op06.github.io/img/360noscope-scope.jpg">
+<link rel="icon" type="image/svg+xml" href="/img/360noscope.svg">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img src="/img/ronindesignz.svg" alt="">
+    <a class="brand" href="/">RoninDesignz</a>
+    <nav aria-label="Site"><a href="/">Projects</a><a href="/apps/">Apps</a></nav>
+  </header>
+
+  <main class="product noscope">
+    <div class="about">
+      <div class="title">
+        <img src="/img/360noscope.svg" alt="">
+        <div>
+          <h1>360NoScope</h1>
+          <p class="meta">An oscilloscope, signal generator and multimeter made from an Arduino Mega</p>
+        </div>
+      </div>
+      <p class="lead">Plug an Arduino Mega 2560 into your Mac or your Android phone and it becomes a bench instrument: watch signals on a labelled screen, make sine, triangle, saw and square waves, and measure volts, resistance, capacitance and frequency.</p>
+
+      <!-- A new version: android/release.sh and app/build.sh in ~/Desktop/360noscope, copy the files over
+           public/downloads/360NoScope*, and change the version, sizes and SHA-256 values on this page. -->
+      <div class="actions">
+        <a class="get big" href="/downloads/360NoScope.apk" download>Android app</a>
+        <a class="get big" href="/downloads/360NoScope-mac.zip" download>Mac app</a>
+        <a class="get big quiet" href="/downloads/360NoScope-firmware.zip" download>Mega firmware</a>
+      </div>
+      <p class="meta under">Version 2.0, beta. Android 8 or later, 0.7 MB. Mac with Apple silicon, macOS 14 or later, 1 MB. Free, no ads, no account.</p>
+
+      <h2>What you need</h2>
+      <ul class="plain">
+        <li>An <b>Arduino Mega 2560</b>, genuine or a CH340 clone, with this firmware on it (once, from the Arduino IDE; the zip has the steps).</li>
+        <li>A USB cable, and for a phone a <b>USB-OTG adapter</b>.</li>
+        <li>A few resistors: 10 kΩ in series with each probe, and the parts listed below for the extras you want.</li>
+      </ul>
+
+      <h2>What it does</h2>
+      <ul class="plain">
+        <li><b>Oscilloscope.</b> Up to four channels on the Mac and two on the phone, 30 000 samples a second shared between them. The grid is labelled in volts and time, the trigger is rising or falling with auto, normal and single modes, and Auto-set fits the screen to the signal.</li>
+        <li><b>Steady numbers.</b> Mean, min, max, peak-to-peak, RMS, frequency, period, duty cycle, rise and fall time, and distortion, each the median of the last eight captures, so they do not flicker.</li>
+        <li><b>Amplifier test.</b> Gain, phase and distortion between two channels, plus input and output resistance from two captures.</li>
+        <li><b>Signal generator.</b> Sine, triangle and saw from pin 10, and a square wave with adjustable duty from pin 6.</li>
+        <li><b>Multimeter.</b> DC and true-RMS AC volts, resistance with lead null, a continuity beep, diode test, capacitance from about 90 nF to 4 mF, and a frequency counter.</li>
+        <li><b>More than 0 to 5 V.</b> Three resistors in front of a pin read −10 V to +10 V, calibrated in two taps.</li>
+        <li><b>Export.</b> The Mac app saves a PNG of the screen and a CSV of the samples.</li>
+      </ul>
+
+      <h2>Wiring</h2>
+      <ul class="plain">
+        <li><b>Probes:</b> any of A0 to A15, each through 10 kΩ. A bare pin reads 0 to 5 V.</li>
+        <li><b>±10 V input:</b> input → 10 kΩ → pin, pin → 10 kΩ → GND, pin → 5.1 kΩ → 5V.</li>
+        <li><b>Meter:</b> tip → 1 kΩ → A2; 220 Ω from A8, 2 kΩ from A9 and 10 kΩ from A10, all to A2; COM to GND; counter on D47.</li>
+        <li><b>Generator:</b> D10 through two 220 Ω / 470 nF filter stages; D6 for the square wave.</li>
+      </ul>
+      <p class="note">Never connect it to mains, or more than 5 V straight to a pin. The probe ground is your computer's or phone's ground.</p>
+
+      <h2>Installing it</h2>
+      <p><b>Android.</b> Download the app and open it from the notification, allow installing from this source, and tap Install (choose Install anyway if Play Protect asks). Plug the Mega in through the OTG adapter and Android offers to open 360NoScope. With nothing plugged in, the Demo button shows made-up signals.</p>
+      <p><b>Mac.</b> Unzip it and drag 360NoScope into Applications. The app is not notarised by Apple, so the first time macOS refuses to open it: open System Settings, Privacy &amp; Security, and click Open Anyway next to 360NoScope.</p>
+      <p><b>Firmware.</b> Open the sketch in the Arduino IDE, choose Arduino Mega 2560 and the board's port, and click Upload. The README in the zip has the details.</p>
+      <p class="meta">This is a beta: the 2.0 firmware is still being checked against a bench oscilloscope. There is no iPhone or Windows version.</p>
+
+      <h2>Checking the files</h2>
+      <p class="meta">SHA-256 of each download:</p>
+      <p class="meta">Android app</p>
+      <p class="hash"><code>66cc40f18e9f8ae29c520ab01a631f64a4a3194d0db11f24f53a62193ac6c810</code></p>
+      <p class="meta">Mac app</p>
+      <p class="hash"><code>35c8927039c2ddeb074d80eba11cd2ec52d732c69c74d195c8694a8090ebe9df</code></p>
+      <p class="meta">Mega firmware</p>
+      <p class="hash"><code>1f13aeb7ba331376240fb0732c73b2ecf1e30a917d34dba774c38ad402cb5cb7</code></p>
+      <p class="meta">The Android app is signed by RoninDesignz. Certificate SHA-256:</p>
+      <p class="hash"><code>c7f5b0eba630a8c3314a41dba7cc20fb4d742a67d11d08703cab11d77b568385</code></p>
+    </div>
+
+    <div class="shots wide">
+      <img src="/img/360noscope-scope.jpg" width="1360" height="820" alt="The Mac app's oscilloscope with two sine waves on a grid labelled in volts and milliseconds, and the measurements beside it. Demo signals.">
+      <img src="/img/360noscope-dmm.jpg" width="1360" height="820" alt="The Mac app's multimeter reading 3.301 V DC in large green digits, with the signal generator controls beside it. Demo signals.">
+    </div>
+  </main>
+
+  <footer>&copy; 2026 RoninDesignz, Cape Town</footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,148 @@
+@font-face { font-family: Inter; src: url(fonts/inter.woff2) format("woff2"); font-weight: 400 600; font-display: swap; }
+@font-face { font-family: "Space Grotesk"; src: url(fonts/space-grotesk.woff2) format("woff2"); font-weight: 500 700; font-display: swap; }
+
+:root {
+  --bg: #0a0a0f; --line: #23232f;
+  --text: #f1f3f8; --muted: #a3abbd;
+  --display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --body: Inter, ui-sans-serif, system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.55 var(--body); -webkit-font-smoothing: antialiased; }
+.wrap { max-width: 1180px; margin: 0 auto; padding: 0 24px; }
+
+header { display: flex; align-items: center; gap: 10px; padding: 20px 0; }
+header img { width: 28px; height: 28px; }
+.brand { font: 700 20px var(--display); letter-spacing: -.01em; }
+a.brand { color: inherit; text-decoration: none; }
+header nav { margin-left: auto; display: flex; gap: 22px; }
+header nav a { color: var(--muted); font-size: 15px; font-weight: 500; text-decoration: none; }
+header nav a:hover, header nav a[aria-current] { color: var(--text); }
+header nav a:focus-visible, .get:focus-visible, .app h2 a:focus-visible { outline: 2px solid #b78bff; outline-offset: 3px; }
+.narrow p a { color: #b78bff; }
+
+.shop { display: grid; gap: 48px; grid-template-columns: minmax(0, 720px); }
+.hero { padding: 24px 0 32px; }
+h1 { font: 700 clamp(34px, 4.4vw, 52px)/1.04 var(--display); letter-spacing: -.035em; margin: 0 0 16px; text-wrap: balance; }
+.hero p { color: var(--muted); font-size: 18px; max-width: 40ch; margin: 0; }
+
+.list { list-style: none; margin: 0; padding: 0; border-bottom: 1px solid var(--line); }
+.row {
+  --accent: var(--text);
+  position: relative; display: grid; grid-template-columns: 52px 1fr; gap: 0 18px;
+  padding: 18px 20px; border-top: 1px solid var(--line);
+  color: inherit; text-decoration: none; transition: background-color .2s;
+}
+.row::before {
+  content: ""; position: absolute; left: 0; top: -1px; bottom: 0; width: 3px;
+  background: var(--accent); transform: scaleY(0); transform-origin: top; transition: transform .25s;
+}
+/* With JS the selected row is .on and stays selected; without it, plain hover does the job. */
+.row.on, .row:focus-visible, html:not(.js) .row:hover { background: color-mix(in srgb, var(--accent) 8%, transparent); }
+.row.on::before, .row:focus-visible::before, html:not(.js) .row:hover::before { transform: scaleY(1); }
+.row:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.row img { width: 52px; height: 52px; border-radius: 12px; }
+.name { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 12px; }
+h2 { font: 600 clamp(24px, 2.6vw, 30px)/1.15 var(--display); letter-spacing: -.02em; margin: 0; }
+.status { font-size: 13px; font-weight: 500; color: var(--accent); border: 1px solid color-mix(in srgb, var(--accent) 45%, transparent); border-radius: 99px; padding: 2px 10px; white-space: nowrap; }
+/* One colour per project. The row's class picks it; the 3D object reads it from here. */
+.unaforge { --accent: #57ab5a; }
+.ngi-bench { --accent: #e8a33d; }
+.physics { --accent: #8fc2ff; }
+.design { --accent: #b78bff; }
+.purrfect { --accent: #f58bb4; }
+.folio { --accent: #7c9cff; }
+.adblock { --accent: #ff4f8b; }
+.noscope { --accent: #3ddc84; }
+.reel { --accent: #7d8cff; }
+
+.row p { color: var(--muted); margin: 6px 0 10px; }
+.go { font-weight: 600; color: var(--accent); text-decoration: underline; text-decoration-color: transparent; text-underline-offset: 5px; transition: text-decoration-color .2s; }
+.row.on .go, .row:focus-visible .go, html:not(.js) .row:hover .go { text-decoration-color: currentColor; }
+
+/* The 3D stage only exists once three.js has a working renderer (html.three). */
+.stage { display: none; pointer-events: none; }
+.three .stage { display: block; position: fixed; inset: 0; z-index: -1; opacity: .45; }
+.stage canvas { display: block; width: 100%; height: 100%; }
+
+footer { color: var(--muted); font-size: 14px; padding: 44px 0 32px; }
+
+@media (max-width: 599px) {
+  .row { grid-template-columns: 40px 1fr; gap: 0 14px; padding: 18px 14px; }
+  .row img { width: 40px; height: 40px; border-radius: 10px; }
+}
+@media (min-width: 900px) {
+  .three .shop { grid-template-columns: minmax(0, 620px) 1fr; }
+  .three .stage { position: sticky; inset: auto; top: 24px; align-self: start; z-index: 0; opacity: 1; height: min(calc(100vh - 48px), 720px); }
+}
+@media (prefers-reduced-motion: reduce) { .row, .row::before, .go { transition: none; } }
+
+/* Owner sign-in and admin page (served by worker.js, not a static file). */
+.narrow { max-width: 460px; padding: 24px 0; }
+.narrow h1 { font-size: 34px; }
+.narrow p { color: var(--muted); }
+form.signin { display: grid; gap: 14px; margin-top: 24px; }
+label { display: grid; gap: 6px; font-size: 14px; font-weight: 500; }
+input { font: inherit; color: var(--text); background: #12121a; border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; }
+input:focus-visible, button:focus-visible { outline: 2px solid #b78bff; outline-offset: 2px; }
+button { font: 600 16px var(--body); color: var(--bg); background: var(--text); border: 0; border-radius: 8px; padding: 11px 16px; cursor: pointer; }
+button.quiet { color: var(--muted); background: none; border: 1px solid var(--line); font-weight: 500; }
+.error { color: #ff9a8f; margin: 16px 0 0; }
+.signout { margin-top: 28px; }
+
+/* The Apps page: one tile for each thing people can install. */
+.page { padding: 24px 0 8px; }
+.lead { color: var(--muted); font-size: 18px; max-width: 54ch; margin: 0 0 32px; }
+.meta { color: var(--muted); font-size: 14px; margin: 0; }
+.apps { --accent: var(--text); list-style: none; margin: 0; padding: 0; display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 440px), 1fr)); }
+.app { display: grid; grid-template-columns: 72px 1fr; gap: 14px 18px; align-items: center; padding: 20px; background: #12121a; border: 1px solid var(--line); border-radius: 18px; }
+.app img { width: 72px; height: 72px; border-radius: 18px; }
+.app h2 { font-size: 22px; margin-bottom: 2px; }
+.app h2 a { color: inherit; text-decoration: none; }
+.app h2 a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.app > p, .app .actions { grid-column: 1 / -1; margin: 0; }
+.app > p { color: var(--muted); }
+.actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.get { display: inline-block; font-weight: 600; color: #0a0a0f; background: var(--accent); border: 1px solid var(--accent); border-radius: 99px; padding: 8px 18px; text-decoration: none; }
+.get.quiet { color: var(--accent); background: none; border-color: color-mix(in srgb, var(--accent) 45%, transparent); }
+.get:hover { filter: brightness(1.1); }
+
+/* An app's own page: the words and the download on the left, its screenshots on the right. */
+.product { display: grid; gap: 40px; padding: 24px 0 8px; }
+.product .title { display: flex; align-items: center; gap: 18px; margin-bottom: 20px; }
+.product .title img { width: 84px; height: 84px; border-radius: 20px; }
+.product h1 { font-size: clamp(28px, 4vw, 40px); margin: 0 0 4px; }
+.product .lead { margin-bottom: 24px; }
+.get.big { font-size: 18px; padding: 13px 28px; }
+.product .under { margin-top: 12px; }
+.product h2 { font-size: 22px; margin: 40px 0 12px; }
+.product p { max-width: 62ch; }
+.plain { margin: 0; padding-left: 22px; max-width: 62ch; }
+.plain li { margin-bottom: 8px; }
+.note { border-left: 3px solid var(--accent); background: color-mix(in srgb, var(--accent) 8%, transparent); border-radius: 6px; padding: 10px 14px; }
+.hash { margin: 6px 0 14px; }
+.hash code { font: 13px ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--text); overflow-wrap: anywhere; }
+/* On a phone the screenshots are a strip that slides sideways; on a wide screen they stand in a row. */
+.shots { display: flex; gap: 14px; align-items: flex-start; overflow-x: auto; padding-bottom: 8px; }
+.shots img { flex: 0 0 auto; width: 62%; max-width: 240px; height: auto; border-radius: 22px; border: 1px solid var(--line); }
+/* Desktop apps: landscape screenshots, stacked. */
+.shots.wide { flex-direction: column; }
+.shots.wide img { width: 100%; max-width: 640px; border-radius: 12px; }
+@media (min-width: 900px) {
+  .product { grid-template-columns: minmax(0, 1fr) auto; }
+  .shots { position: sticky; top: 24px; overflow: visible; }
+  .shots img { width: 190px; }
+  .shots.wide img { width: 460px; }
+}
+
+.homelab { --accent: #ff5c48; }
+.homelab kbd { font: 600 13px/1 ui-monospace, monospace; border: 1px solid color-mix(in srgb, var(--accent) 50%, transparent); border-radius: 5px; padding: 2px 6px; white-space: nowrap; }
+.homelab .keys { display: grid; grid-template-columns: max-content 1fr; gap: 8px 16px; padding: 0; margin: 0; }
+.homelab .keys dt { margin: 0; }
+.homelab .keys dd { margin: 0; color: var(--muted); }
+.homelab .about { min-width: 0; }
+.homelab code { overflow-wrap: anywhere; word-break: break-all; }
+.homelab .keys { grid-template-columns: minmax(0, max-content) minmax(0, 1fr); }
+.homelab .keys dt { overflow-wrap: anywhere; }
+@media (max-width: 520px) { .homelab .keys { grid-template-columns: minmax(0, 1fr); gap: 2px; } .homelab .keys dd { margin-bottom: 10px; } } /* phones: key above its description */
+.homelab kbd { white-space: normal; }

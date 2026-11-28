@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RoninDesignz</title>
+<meta name="description" content="Everything RoninDesignz builds, in one place: Unaforge, The NGI Bench, Physics Playground and design work.">
+<meta name="theme-color" content="#0a0a0f">
+<link rel="icon" type="image/svg+xml" href="img/ronindesignz.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img src="img/ronindesignz.svg" alt="">
+    <span class="brand">RoninDesignz</span>
+    <nav aria-label="Site"><a href="./" aria-current="page">Projects</a><a href="apps/">Apps</a></nav>
+  </header>
+
+  <main class="shop">
+    <div>
+      <section class="hero">
+        <h1>Everything I build, in one place.</h1>
+        <p>Engineering tools, study gear, a game and apps, made in Cape Town. Pick one to go to its own page.</p>
+      </section>
+
+      <!-- To add a project: copy one <li>, change the link, icon and text, and give it a colour class in style.css.
+           data-model picks its 3D object: gears, signal, atom, keys or solid.
+           Something people install also goes on the Apps page (apps/index.html). -->
+      <ul class="list">
+        <li>
+          <a class="row unaforge" data-model="gears" href="https://unaforge.netlify.app">
+            <img src="img/unaforge.png" alt="">
+            <div>
+              <div class="name"><h2>Unaforge</h2><span class="status">Closed beta</span></div>
+              <p>From schematic to stress test. A desktop engineering workbench with schematic capture and simulation in one app.</p>
+              <span class="go">Open the beta portal</span>
+            </div>
+          </a>
+        </li>
+        <li>
+          <a class="row ngi-bench" data-model="signal" href="https://the-ngi-bench.misty-scale.workers.dev">
+            <img src="img/ngi-bench.png" alt="">
+            <div>
+              <div class="name"><h2>The NGI Bench</h2><span class="status">Invite only</span></div>
+              <p>Eight first-year modules, twenty-three virtual labs, a scientific calculator and a page reader that marks your working. One file that works with the network off.</p>
+              <span class="go">Enter your invite code</span>
+            </div>
+          </a>
+        </li>
+        <li>
+          <a class="row physics" data-model="atom" href="https://ronin-op06.github.io/physics-playground/">
+            <img src="img/physics-playground.png" alt="">
+            <div>
+              <div class="name"><h2>Physics Playground</h2><span class="status">Free download</span></div>
+              <p>Build with blocks, gears and machines, drive, fly a jetpack, dig and blow things up, alone or with up to six players. For Mac, Windows and Android.</p>
+              <span class="go">Get the game</span>
+            </div>
+          </a>
+        </li>
+        <li>
+          <a class="row purrfect" data-model="keys" href="apps/purrfect-science-calculator/">
+            <img src="img/purrfect-calc.svg" alt="">
+            <div>
+              <div class="name"><h2>Purrfect Science Calculator</h2><span class="status">Free download</span></div>
+              <p>A scientific calculator for Android with 100-digit answers, exact fractions and an animated cat. Works offline and asks for no permissions.</p>
+              <span class="go">See the calculator</span>
+            </div>
+          </a>
+        </li>
+        <li>
+          <a class="row adblock" data-model="solid" href="apps/anime-adblock/">
+            <img src="img/anime-adblock.png" alt="">
+            <div>
+              <div class="name"><h2>Anime Adblock</h2><span class="status">Free download</span></div>
+              <p>A Chrome, Edge and Brave extension that keeps anime sites free of pop-ups, redirects and ad boxes, and fetches new ad lists by itself every day.</p>
+              <span class="go">See the extension</span>
+            </div>
+          </a>
+        </li>
+        <li>
+          <a class="row design" data-model="solid" href="https://ronindesignz.netlify.app">
+            <img src="img/ronindesignz.svg" alt="">
+            <div>
+              <div class="name"><h2>Design work</h2><span class="status">Portfolio</span></div>
+              <p>Web development, UI/UX, 3D modelling and illustration by Ronin Beerwinkel.</p>
+              <span class="go">See the portfolio and get in touch</span>
+            </div>
+          </a>
+        </li>
+      </ul>
+    </div>
+
+    <div class="stage" aria-hidden="true"></div>
+  </main>
+
+  <footer>&copy; 2026 RoninDesignz, Cape Town</footer>
+</div>
+
+<script src="vendor/three.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
