@@ -39,7 +39,7 @@
         <a class="get big" href="/downloads/Reel.apk" download>Android app</a>
         <a class="get big" href="/downloads/ReelSetup.exe" download>Windows app</a>
       </div>
-      <p class="meta under">Mac version 1.2: Apple silicon, macOS 14 or later, 17 MB. Android version 1.1: Android 10 or later on a 64-bit phone, 24 MB. Windows 10 or 11, 64-bit, beta, about 87 MB downloaded while it installs. Free, no ads, no account.</p>
+      <p class="meta under">Mac version 1.2: Apple silicon, macOS 14 or later, 17 MB. Android version 1.2: Android 10 or later on a 64-bit phone, 24 MB. Windows 10 or 11, 64-bit, beta, about 87 MB downloaded while it installs. Free, no ads, no account.</p>
 
       <h2>What it does</h2>
       <ul class="plain">
@@ -48,6 +48,7 @@
         <li><b>Picks up where you left off.</b> Every file remembers its place. Finished ones get a tick, which clears again if you watch it over.</li>
         <li><b>Converts.</b> Turn a video into a smaller one (from 4K down to 144p) or into MP3, M4A or WAV, using the same engine that plays it. The original is never touched and nothing is overwritten. On the Mac you can also pick the frame rate, bitrate, channels and save folder.</li>
         <li><b>Downloads videos.</b> Paste or share a video link and Reel lists every size it comes in, with how big each file is, so you can pick one that suits your data. Video, or just the sound as MP3. On Android, share from the video app and choose Download with Reel.</li>
+        <li><b>Plays videos as music (Android).</b> Long-press a video and choose Play as music: just the sound, and it keeps going with the screen off.</li>
         <li><b>Makes old videos sharper (Mac).</b> Enhance uses Apple's machine-learning upscaler to turn a low-quality video into a sharper 720p or 1080p one, instead of just stretching it. Needs macOS 26.</li>
         <li><b>Your history, your call.</b> Recently Watched lists what you played, newest first. Remove single items, a selection, or clear it all; the files stay where they are.</li>
         <li><b>Plays anything.</b> MP4, MKV, AVI, MOV, WebM, WMV, MP3, FLAC, Opus and the rest, with subtitle and audio-track choice.</li>
@@ -58,18 +59,18 @@
       <h2>Installing it</h2>
       <p>Unzip it and drag Reel into Applications. The app is not notarised by Apple, so the first time macOS refuses to open it: open System Settings, Privacy &amp; Security, and click Open Anyway next to Reel. Allow it to see your Desktop, Documents and Downloads folders when it asks, or it cannot find what is there.</p>
       <p>To open all your media in Reel, choose Reel, then Make Reel the Default Player.</p>
-      <p><b>Android.</b> Download Reel.apk on the phone and open it. Android asks whether your browser may install apps: allow it, then tap Install. Play Protect may say it does not know the app; choose to install anyway. Reel asks to see your videos and music, and to show a notification so music can keep playing with the screen off. Converted files go to Movies/Reel and Music/Reel. Long-press anything for Convert, Favourites and history options.</p>
+      <p><b>Android.</b> Download Reel.apk on the phone and open it. Android asks whether your browser may install apps: allow it, then tap Install. Play Protect may say it does not know the app; choose to install anyway. Reel asks to see your videos and music, and to show a notification so music can keep playing with the screen off. Converted files go to Movies/Reel and Music/Reel. Long-press anything for Play as music (videos), Convert, Favourites and history options.</p>
       <p><b>Windows.</b> Run ReelSetup.exe. It is not signed, so SmartScreen may warn you: click More info, then Run anyway. The installer downloads the app while it installs and checks every piece. At the end it can open Default Apps, where you choose Reel for your video and music files (Windows does not let an app make itself the default). The Windows version is new: it has a smaller set of themes than the Mac one and has not yet been tested on many PCs, so please report anything odd.</p>
 
       <h2>Checking the file</h2>
       <p class="meta">SHA-256 of the Mac app:</p>
       <p class="hash"><code>7c642004ba8e0c55754a143ec5d5ad1c3e6f21f9856e9ac8381fe7c43e570055</code></p>
       <p class="meta">SHA-256 of the Android app:</p>
-      <p class="hash"><code>4b4b3e2b1599351ca3f2e97370050ab9a43aeefcdc9ed9693a205ef9f3c5f336</code></p>
+      <p class="hash"><code>9a4676812d1091c7d2dcdc8086d6d8817d542da003c152c665595e008dc17dc4</code></p>
       <p class="meta">SHA-256 of the Windows installer:</p>
       <p class="hash"><code>461766b120ac039a3a6ae021e9131a54a0c3b8e36d2eef3630d90c8adb603d13</code></p>
       <p class="meta">SHA-256 of the Android source:</p>
-      <p class="hash"><code>5ccf6ff259698b9b0352065401c8551a4b565050aeb1d804055b25c6e4e4b331</code></p>
+      <p class="hash"><code>2ce4e3b713557bbf7e325d9421a1c0e4735b46c1f160dc24af0990c8ee1137ac</code></p>
       <p class="meta">Reel uses VLCKit (Mac) and LibVLC (Android and Windows) by VideoLAN under the LGPL 2.1. The licence is inside each app, and the source is at videolan.org. On the Mac, Download Video uses yt-dlp, which Reel fetches the first time you ask for it.</p>
       <p class="meta">Reel for Android uses NewPipe Extractor (GPL 3) to download videos, so Reel for Android is itself free software under the GPL 3. <a href="/downloads/Reel-android-source.zip" download>Get its complete source</a> (zip, 0.2 MB).</p>
     </div>
