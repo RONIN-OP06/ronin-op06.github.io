@@ -31,7 +31,7 @@
       </div>
       <p class="lead">Reel finds the videos and music on your Mac or phone by itself and sorts them into playlists: what you were halfway through, what is new, what you have not watched, TV shows by season and episode, albums and artists. It plays everything VLC plays, because it uses VLC's engine.</p>
 
-      <!-- A new version: ./build.sh in ~/Desktop/Reel, zip build/Reel.app with ditto -c -k --keepParent,
+      <!-- A new version: ./build.sh in ~/Desktop/Reel, zip build/Reel.app with ditto -c -k --norsrc --noextattr --keepParent,
            copy it over public/downloads/Reel-mac.zip, and change the version, size and SHA-256 on this page.
            Android: ~/Desktop/Reel/android/release.sh, copy app-release.apk over public/downloads/Reel.apk, same edits.
            Android is GPL-3 (NewPipe Extractor): every new APK needs a matching Reel-android-source.zip beside it. -->
@@ -39,7 +39,7 @@
         <a class="get big" href="/downloads/Reel-mac.zip" download>Mac app</a>
         <a class="get big" href="/downloads/Reel.apk" download>Android app</a>
       </div>
-      <p class="meta under">Mac version 1.2: Apple silicon, macOS 14 or later, 17 MB. Android version 1.2: Android 13 or later on a 64-bit phone, 24 MB. Free, no ads, no account.</p>
+      <p class="meta under">Mac version 1.2.1: Apple silicon, macOS 14 or later, 17 MB. Android version 1.3: Android 13 or later on a 64-bit phone, 24 MB. Free, no ads, no account.</p>
 
       <h2>What it does</h2>
       <ul class="plain">
@@ -47,7 +47,7 @@
         <li><b>Smart playlists.</b> Continue Watching, Recently Added, Unwatched, Most Played, Favourites, Movies, Clips, TV Shows, Artists, Albums and Folders, kept up to date as files come and go.</li>
         <li><b>Picks up where you left off.</b> Every file remembers its place. Finished ones get a tick, which clears again if you watch it over.</li>
         <li><b>Converts.</b> Turn a video into a smaller one (from 4K down to 144p) or into MP3, M4A or WAV, using the same engine that plays it. The original is never touched and nothing is overwritten. On the Mac you can also pick the frame rate, bitrate, channels and save folder.</li>
-        <li><b>Downloads videos.</b> Paste or share a video link and Reel lists every size it comes in, with how big each file is, so you can pick one that suits your data. Video, or just the sound as MP3. On Android, share from the video app and choose Download with Reel.</li>
+        <li><b>Downloads videos.</b> Paste a YouTube link and Reel lists every size it comes in, with how big each file is, so you can pick one that suits your data. Video, or just the sound as MP3. On Android it has its own Download page with progress, Cancel and Retry, and you can also share a video to Reel.</li>
         <li><b>Plays videos as music (Android).</b> Long-press a video and choose Play as music: just the sound, and it keeps going with the screen off.</li>
         <li><b>Makes old videos sharper (Mac).</b> Enhance uses Apple's machine-learning upscaler to turn a low-quality video into a sharper 720p or 1080p one, instead of just stretching it. Needs macOS 26.</li>
         <li><b>Your history, your call.</b> Recently Watched lists what you played, newest first. Remove single items, a selection, or clear it all; the files stay where they are.</li>
@@ -64,11 +64,11 @@
 
       <h2>Checking the file</h2>
       <p class="meta">SHA-256 of the Mac app:</p>
-      <p class="hash"><code>7c642004ba8e0c55754a143ec5d5ad1c3e6f21f9856e9ac8381fe7c43e570055</code></p>
+      <p class="hash"><code>8949b1cac5634df340f3cc973ebcb2d802ebb09df3dd41cb336d119eb4e49039</code></p>
       <p class="meta">SHA-256 of the Android app:</p>
-      <p class="hash"><code>9a4676812d1091c7d2dcdc8086d6d8817d542da003c152c665595e008dc17dc4</code></p>
+      <p class="hash"><code>e0f2193f6a8416eddc34ca90fc8eab07521860ec2801b664bf6fbc11a59b168a</code></p>
       <p class="meta">SHA-256 of the Android source:</p>
-      <p class="hash"><code>2ce4e3b713557bbf7e325d9421a1c0e4735b46c1f160dc24af0990c8ee1137ac</code></p>
+      <p class="hash"><code>41ff3e190caf8d09b4cf4991790108f71ea5b3b82f753cf5b258c228bc3de301</code></p>
       <p class="meta">Reel uses VLCKit (Mac) and LibVLC (Android) by VideoLAN under the LGPL 2.1. The licence is inside each app, and the source is at videolan.org. On the Mac, Download Video uses yt-dlp, which Reel fetches the first time you ask for it.</p>
       <p class="meta">Reel for Android uses NewPipe Extractor (GPL 3) to download videos, so Reel for Android is itself free software under the GPL 3. <a href="/downloads/Reel-android-source.zip" download>Get its complete source</a> (zip, 0.2 MB).</p>
     </div>
