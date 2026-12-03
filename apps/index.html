@@ -3,28 +3,29 @@
 <head>
 <meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Apps | RoninDesignz</title>
-<meta name="description" content="The apps RoninDesignz has made, in one place: what each one is, who it is for, and how to get it.">
-<meta name="theme-color" content="#0a0a0f">
-<link rel="icon" type="image/svg+xml" href="/img/ronindesignz.svg">
-<link rel="stylesheet" href="/style.css">
+<title>Apps | Iterum</title>
+<meta name="description" content="The apps Iterum has made, in one place: what each one is, who it is for, and how to get it.">
+<meta name="theme-color" content="#16191d">
+<link rel="icon" type="image/svg+xml" href="/img/iterum.svg">
+<link rel="stylesheet" href="/style.css"><script src="/tilt.js" defer></script><script src="/vendor/three.min.js" defer></script><script src="/app.js" defer></script>
 </head>
 <body>
 <div class="wrap">
   <header>
-    <img src="/img/ronindesignz.svg" alt="">
-    <a class="brand" href="/">RoninDesignz</a>
+    <img src="/img/iterum.svg" alt="">
+    <a class="brand" href="/">Iterum</a>
     <nav aria-label="Site"><a href="/">Projects</a><a href="/apps/" aria-current="page">Apps</a></nav>
   </header>
 
   <main class="page">
+    <div class="show" data-model="apps" aria-hidden="true"><div class="slot"></div></div>
     <h1>Apps I made</h1>
     <p class="lead">Everything I have built that you can install. Each one says what it runs on, what it costs and how to get it.</p>
 
-    <!-- To add an app: copy one <li>, change the icon, text and links, and give it a colour class from style.css.
+    <!-- To add an app: copy one <li>, change the icon, text and links, and give it a data-model from app.js.
          An app whose file is hosted here goes in public/downloads/ and gets a page of its own under public/apps/. -->
     <ul class="apps">
-      <li class="app purrfect">
+      <li class="app purrfect" data-model="cat">
         <img src="/img/purrfect-calc.svg" alt="">
         <div>
           <h2><a href="/apps/purrfect-science-calculator/">Purrfect Science Calculator</a></h2>
@@ -36,7 +37,7 @@
           <a class="get quiet" href="/apps/purrfect-science-calculator/">See the app</a>
         </div>
       </li>
-      <li class="app adblock">
+      <li class="app adblock" data-model="shield">
         <img src="/img/anime-adblock.png" alt="">
         <div>
           <h2><a href="/apps/anime-adblock/">Anime Adblock</a></h2>
@@ -48,7 +49,7 @@
           <a class="get quiet" href="/apps/anime-adblock/">See the extension</a>
         </div>
       </li>
-      <li class="app reel">
+      <li class="app reel" data-model="reel">
         <img src="/img/reel.svg" alt="">
         <div>
           <h2><a href="/apps/reel/">Reel</a></h2>
@@ -61,7 +62,7 @@
           <a class="get quiet" href="/apps/reel/">See the app</a>
         </div>
       </li>
-      <li class="app noscope">
+      <li class="app noscope" data-model="scope">
         <img src="/img/360noscope.svg" alt="">
         <div>
           <h2><a href="/apps/360noscope/">360NoScope</a></h2>
@@ -74,7 +75,7 @@
           <a class="get quiet" href="/apps/360noscope/">See the app</a>
         </div>
       </li>
-      <li class="app folio">
+      <li class="app folio" data-model="book">
         <img src="/img/folio-classroom.svg" alt="">
         <div>
           <h2><a href="/apps/folio-classroom/">Folio Classroom</a></h2>
@@ -85,7 +86,7 @@
           <a class="get quiet" href="/apps/folio-classroom/">See the app</a>
         </div>
       </li>
-      <li class="app physics">
+      <li class="app physics" data-model="car">
         <img src="/img/physics-playground.png" alt="">
         <div>
           <h2><a href="https://ronin-op06.github.io/physics-playground/">Physics Playground</a></h2>
@@ -96,7 +97,7 @@
           <a class="get" href="https://ronin-op06.github.io/physics-playground/">Get the game</a>
         </div>
       </li>
-      <li class="app ngi-bench">
+      <li class="app ngi-bench" data-model="wave">
         <img src="/img/ngi-bench.png" alt="">
         <div>
           <h2><a href="https://the-ngi-bench.misty-scale.workers.dev">The NGI Bench</a></h2>
@@ -107,7 +108,7 @@
           <a class="get quiet" href="https://the-ngi-bench.misty-scale.workers.dev">Enter your invite code</a>
         </div>
       </li>
-      <li class="app unaforge">
+      <li class="app unaforge" data-model="gears">
         <img src="/img/unaforge.png" alt="">
         <div>
           <h2><a href="https://unaforge.netlify.app">Unaforge</a></h2>
@@ -121,7 +122,7 @@
     </ul>
   </main>
 
-  <footer>&copy; 2026 RoninDesignz, Cape Town</footer>
+  <footer>&copy; 2026 Iterum, Cape Town. One more time.</footer>
 </div>
 </body>
 </html>

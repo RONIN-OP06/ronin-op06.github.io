@@ -3,101 +3,116 @@
 <head>
 <meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>RoninDesignz</title>
-<meta name="description" content="Everything RoninDesignz builds, in one place: Unaforge, The NGI Bench, Physics Playground and design work.">
-<meta name="theme-color" content="#0a0a0f">
-<link rel="icon" type="image/svg+xml" href="img/ronindesignz.svg">
+<title>Iterum | One more time.</title>
+<meta name="description" content="Everything Iterum builds, in one place: Unaforge, Kunektor, The NGI Bench, Physics Playground, apps and design work.">
+<meta name="theme-color" content="#16191d">
+<link rel="icon" type="image/svg+xml" href="img/iterum.svg">
 <link rel="stylesheet" href="style.css">
+<script src="vendor/three.min.js" defer></script>
+<script src="app.js" defer></script>
 </head>
-<body>
-<div class="wrap">
+<body class="home">
   <header>
-    <img src="img/ronindesignz.svg" alt="">
-    <span class="brand">RoninDesignz</span>
+    <img src="img/iterum.svg" alt="">
+    <span class="brand">Iterum</span>
     <nav aria-label="Site"><a href="./" aria-current="page">Projects</a><a href="apps/">Apps</a></nav>
   </header>
 
-  <main class="shop">
-    <div>
-      <section class="hero">
-        <h1>Everything I build, in one place.</h1>
-        <p>Engineering tools, study gear, a game and apps, made in Cape Town. Pick one to go to its own page.</p>
-      </section>
+  <!-- One heap of 3D blocks rebuilds itself into each project as the page scrolls (app.js).
+       To add a project: copy one <section>, change the link, icon and text, pick its data-model from app.js, and add its icon to the dock at the bottom.
+       Something people install also goes on the Apps page (apps/index.html). -->
+  <main>
+    <section class="band hero" data-model="name">
+      <div class="slot"></div>
+      <div class="copy">
+        <h1>One more time.</h1>
+        <p>Everything I build, in one place: engineering tools, study gear, a game and apps, made in Cape Town. Scroll, and the blocks rebuild themselves into each one. Click or tap the blocks to knock them apart.</p>
+      </div>
+    </section>
+    <section class="band unaforge" id="unaforge" data-model="gears">
+      <div class="slot"><img src="img/unaforge.png" alt="" loading="lazy"></div>
+      <div class="copy">
+        <h2>Unaforge</h2>
+        <p class="status">Closed beta</p>
+        <p>From schematic to stress test. A desktop engineering workbench with schematic capture and simulation in one app.</p>
+        <a class="get big" href="https://unaforge.netlify.app">Open the beta portal</a>
+      </div>
+    </section>
+    <section class="band kunektor" id="kunektor" data-model="bee">
+      <div class="slot"><img src="img/kunektor.svg" alt="" loading="lazy"></div>
+      <div class="copy">
+        <h2>Kunektor</h2>
+        <p class="status">In development</p>
+        <p>A desktop app for designing electronics. Draw the circuit, simulate it, lay out the board and export the files a factory needs to make it. No download yet.</p>
+      </div>
+    </section>
+    <section class="band ngi-bench" id="ngi-bench" data-model="wave">
+      <div class="slot"><img src="img/ngi-bench.png" alt="" loading="lazy"></div>
+      <div class="copy">
+        <h2>The NGI Bench</h2>
+        <p class="status">Invite only</p>
+        <p>Eight first-year modules, twenty-three virtual labs, a scientific calculator and a page reader that marks your working. One file that works with the network off.</p>
+        <a class="get big" href="https://the-ngi-bench.misty-scale.workers.dev">Enter your invite code</a>
+      </div>
+    </section>
+    <section class="band physics" id="physics" data-model="car">
+      <div class="slot"><img src="img/physics-playground.png" alt="" loading="lazy"></div>
+      <div class="copy">
+        <h2>Physics Playground</h2>
+        <p class="status">Free download</p>
+        <p>Build with blocks, gears and machines, drive, fly a jetpack, dig and blow things up, alone or with up to six players. For Mac, Windows and Android.</p>
+        <a class="get big" href="https://ronin-op06.github.io/physics-playground/">Get the game</a>
+      </div>
+    </section>
+    <section class="band purrfect" id="purrfect" data-model="cat">
+      <div class="slot"><img src="img/purrfect-calc.svg" alt="" loading="lazy"></div>
+      <div class="copy">
+        <h2>Purrfect Science Calculator</h2>
+        <p class="status">Free download</p>
+        <p>A scientific calculator for Android with 100-digit answers, exact fractions and an animated cat. Works offline and asks for no permissions.</p>
+        <a class="get big" href="apps/purrfect-science-calculator/">See the calculator</a>
+      </div>
+    </section>
+    <section class="band reel" id="reel" data-model="reel">
+      <div class="slot"><img src="img/reel.svg" alt="" loading="lazy"></div>
+      <div class="copy">
+        <h2>Reel</h2>
+        <p class="status">Free download</p>
+        <p>A media player for Mac and Android. It finds your videos and music by itself, sorts them into smart playlists, downloads videos from a link and converts them.</p>
+        <a class="get big" href="apps/reel/">See the player</a>
+      </div>
+    </section>
+    <section class="band adblock" id="adblock" data-model="shield">
+      <div class="slot"><img src="img/anime-adblock.png" alt="" loading="lazy"></div>
+      <div class="copy">
+        <h2>Anime Adblock</h2>
+        <p class="status">Free download</p>
+        <p>A Chrome, Edge and Brave extension that keeps anime sites free of pop-ups, redirects and ad boxes, and fetches new ad lists by itself every day.</p>
+        <a class="get big" href="apps/anime-adblock/">See the extension</a>
+      </div>
+    </section>
+    <section class="band design" id="design" data-model="knot">
+      <div class="slot"><img src="img/iterum.svg" alt="" loading="lazy"></div>
+      <div class="copy">
+        <h2>Design work</h2>
+        <p class="status">Portfolio</p>
+        <p>Web development, UI/UX, 3D modelling and illustration by Ronin Beerwinkel.</p>
+        <a class="get big" href="https://ronindesignz.netlify.app">See the portfolio and get in touch</a>
+      </div>
+    </section>
 
-      <!-- To add a project: copy one <li>, change the link, icon and text, and give it a colour class in style.css.
-           data-model picks its 3D object: gears, signal, atom, keys or solid.
-           Something people install also goes on the Apps page (apps/index.html). -->
-      <ul class="list">
-        <li>
-          <a class="row unaforge" data-model="gears" href="https://unaforge.netlify.app">
-            <img src="img/unaforge.png" alt="">
-            <div>
-              <div class="name"><h2>Unaforge</h2><span class="status">Closed beta</span></div>
-              <p>From schematic to stress test. A desktop engineering workbench with schematic capture and simulation in one app.</p>
-              <span class="go">Open the beta portal</span>
-            </div>
-          </a>
-        </li>
-        <li>
-          <a class="row ngi-bench" data-model="signal" href="https://the-ngi-bench.misty-scale.workers.dev">
-            <img src="img/ngi-bench.png" alt="">
-            <div>
-              <div class="name"><h2>The NGI Bench</h2><span class="status">Invite only</span></div>
-              <p>Eight first-year modules, twenty-three virtual labs, a scientific calculator and a page reader that marks your working. One file that works with the network off.</p>
-              <span class="go">Enter your invite code</span>
-            </div>
-          </a>
-        </li>
-        <li>
-          <a class="row physics" data-model="atom" href="https://ronin-op06.github.io/physics-playground/">
-            <img src="img/physics-playground.png" alt="">
-            <div>
-              <div class="name"><h2>Physics Playground</h2><span class="status">Free download</span></div>
-              <p>Build with blocks, gears and machines, drive, fly a jetpack, dig and blow things up, alone or with up to six players. For Mac, Windows and Android.</p>
-              <span class="go">Get the game</span>
-            </div>
-          </a>
-        </li>
-        <li>
-          <a class="row purrfect" data-model="keys" href="apps/purrfect-science-calculator/">
-            <img src="img/purrfect-calc.svg" alt="">
-            <div>
-              <div class="name"><h2>Purrfect Science Calculator</h2><span class="status">Free download</span></div>
-              <p>A scientific calculator for Android with 100-digit answers, exact fractions and an animated cat. Works offline and asks for no permissions.</p>
-              <span class="go">See the calculator</span>
-            </div>
-          </a>
-        </li>
-        <li>
-          <a class="row adblock" data-model="solid" href="apps/anime-adblock/">
-            <img src="img/anime-adblock.png" alt="">
-            <div>
-              <div class="name"><h2>Anime Adblock</h2><span class="status">Free download</span></div>
-              <p>A Chrome, Edge and Brave extension that keeps anime sites free of pop-ups, redirects and ad boxes, and fetches new ad lists by itself every day.</p>
-              <span class="go">See the extension</span>
-            </div>
-          </a>
-        </li>
-        <li>
-          <a class="row design" data-model="solid" href="https://ronindesignz.netlify.app">
-            <img src="img/ronindesignz.svg" alt="">
-            <div>
-              <div class="name"><h2>Design work</h2><span class="status">Portfolio</span></div>
-              <p>Web development, UI/UX, 3D modelling and illustration by Ronin Beerwinkel.</p>
-              <span class="go">See the portfolio and get in touch</span>
-            </div>
-          </a>
-        </li>
-      </ul>
-    </div>
-
-    <div class="stage" aria-hidden="true"></div>
+    <section class="band shelf">
+      <h2>Ready to install</h2>
+      <ul><li><a href="apps/reel/"><img src="img/reel.svg" alt="" loading="lazy"><b>Reel</b><span>Mac, Android</span></a></li><li><a href="apps/360noscope/"><img src="img/360noscope.svg" alt="" loading="lazy"><b>360NoScope</b><span>Android, Mac, Arduino Mega</span></a></li><li><a href="apps/purrfect-science-calculator/"><img src="img/purrfect-calc.svg" alt="" loading="lazy"><b>Purrfect Science Calculator</b><span>Android</span></a></li><li><a href="apps/anime-adblock/"><img src="img/anime-adblock.png" alt="" loading="lazy"><b>Anime Adblock</b><span>Chrome, Edge, Brave</span></a></li></ul>
+      <a class="get big" href="apps/">See every app</a>
+    </section>
   </main>
 
-  <footer>&copy; 2026 RoninDesignz, Cape Town</footer>
-</div>
+  <footer class="band end" data-model="heap">
+    <p>&copy; 2026 Iterum, Cape Town. One more time.</p>
+    <div class="slot"></div>
+  </footer>
 
-<script src="vendor/three.min.js"></script>
-<script src="app.js"></script>
+  <nav class="dock" aria-label="Projects"><a class="unaforge" href="#unaforge"><img src="img/unaforge.png" alt="Unaforge" title="Unaforge"></a><a class="kunektor" href="#kunektor"><img src="img/kunektor.svg" alt="Kunektor" title="Kunektor"></a><a class="ngi-bench" href="#ngi-bench"><img src="img/ngi-bench.png" alt="The NGI Bench" title="The NGI Bench"></a><a class="physics" href="#physics"><img src="img/physics-playground.png" alt="Physics Playground" title="Physics Playground"></a><a class="purrfect" href="#purrfect"><img src="img/purrfect-calc.svg" alt="Purrfect Science Calculator" title="Purrfect Science Calculator"></a><a class="reel" href="#reel"><img src="img/reel.svg" alt="Reel" title="Reel"></a><a class="adblock" href="#adblock"><img src="img/anime-adblock.png" alt="Anime Adblock" title="Anime Adblock"></a><a class="design" href="#design"><img src="img/iterum.svg" alt="Design work" title="Design work"></a></nav>
 </body>
 </html>
