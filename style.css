@@ -196,6 +196,7 @@ html:not(.three) .show { display: none; }
   .app.reel img, .product.reel .title img { view-transition-name: icon-reel; }
   .app.noscope img, .product.noscope .title img { view-transition-name: icon-noscope; }
   .app.purrfect img, .product.purrfect .title img { view-transition-name: icon-purrfect; }
+  .app.purrfect-days img, .product.purrfect-days .title img { view-transition-name: icon-purrfect-days; }
   .app.adblock img, .product.adblock .title img { view-transition-name: icon-adblock; }
   .app.folio img, .product.folio .title img { view-transition-name: icon-folio; }
 }

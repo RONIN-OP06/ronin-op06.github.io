@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Purrfect Days | Iterum</title>
+<meta name="description" content="A gentle Android companion: pill reminders, a daily mood and sleep check-in, meals, water and a private journal, with an animated cat. Everything stays on your phone.">
+<meta name="theme-color" content="#16191d">
+<meta property="og:title" content="Purrfect Days">
+<meta property="og:description" content="Gentle pill reminders, a mood and sleep check-in, meals, water and a private journal, with an animated cat.">
+<link rel="icon" type="image/svg+xml" href="/img/purrfect-days.svg">
+<link rel="stylesheet" href="/style.css"><script src="/tilt.js" defer></script><script src="/vendor/three.min.js" defer></script><script src="/app.js" defer></script>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img src="/img/iterum.svg" alt="">
+    <a class="brand" href="/">Iterum</a>
+    <nav aria-label="Site"><a href="/">Projects</a><a href="/apps/">Apps</a></nav>
+  </header>
+
+  <main class="product purrfect-days">
+    <div class="show" data-model="cat" aria-hidden="true"><div class="slot"></div></div>
+    <div class="about">
+      <div class="title">
+        <img src="/img/purrfect-days.svg" alt="">
+        <div>
+          <h1>Purrfect Days</h1>
+          <p class="meta">Pills, mood, meals and a journal, for Android</p>
+        </div>
+      </div>
+      <p class="lead">A soft pink companion that reminds you about your medicine, asks how you are, and keeps a private diary, with the same cat as the Purrfect calculator. Nothing leaves your phone.</p>
+
+      <!-- A new version: build it with release.sh in ~/Desktop/ITERUM_APP_PURRFECTDAYS, copy the APK over
+           public/downloads/PurrfectDays.apk, and change the version, size and SHA-256 on this page. -->
+      <a class="get big" href="/downloads/PurrfectDays.apk" download>Download for Android</a>
+      <p class="meta under">Version 1.0. 0.7 MB. Android 8 or later. Free, with no ads and no account.</p>
+
+      <h2>What it does</h2>
+      <ul class="plain">
+        <li><b>Pill reminders.</b> A reminder at each dose time, a gentle nudge half an hour later, and "Took them" or "Snooze" right on the notification.</li>
+        <li><b>Which pill is which.</b> Each medicine has its colour and shape drawn beside its name, dose and how to take it, and a count warns you when it is time to order more.</li>
+        <li><b>A 30-second check-in.</b> Mood from very low to very high, each step described in words, plus sleep, worry and irritability, with a four-week chart.</li>
+        <li><b>Meals and water,</b> with a week at a glance.</li>
+        <li><b>A private journal,</b> with a gentle prompt when you don't know where to start.</li>
+        <li><b>Your plan.</b> Your own early warning signs, what helps you, your people (tap to call) and South African crisis lines, all in one place.</li>
+        <li><b>Share with your doctor.</b> A simple table of mood, sleep, pills, meals and water for the last 90 days. Your journal is never included.</li>
+      </ul>
+
+      <h2>What it asks for</h2>
+      <p>Notifications, alarms that ring on time, and to start again after the phone restarts, so the reminders keep working. It has no internet permission, so nothing you write can leave your phone unless you share it yourself.</p>
+      <p class="note">Purrfect Days reminds and records. It is not medical advice: follow your doctor's instructions about your medicine.</p>
+
+      <h2>Installing it</h2>
+      <p class="note">The app is not on Google Play, so Android warns about it the first time. You only do this once.</p>
+      <ol class="plain">
+        <li>Tap <b>Download for Android</b>, then open the file from the notification or the Files app.</li>
+        <li>Android asks to allow installing from this source. Allow it, then tap <b>Install</b>. If Play Protect says it does not know the app, choose <b>Install anyway</b>.</li>
+        <li>Open <b>Purrfect Days</b> and allow notifications.</li>
+        <li>If reminders don't arrive, open the app's settings, then Battery, and choose <b>Unrestricted</b>. Some phones put apps to sleep to save battery.</li>
+      </ol>
+      <p class="meta">To update later, download the newer version here and install it over the old one. Your records are kept. There is no iPhone version.</p>
+
+      <h2>Checking the file</h2>
+      <p class="meta">If you want to be sure the download is the one published here, compare its SHA-256:</p>
+      <p class="hash"><code>b77c26f5744a083578173f4bf0b5fcadb0054c63456ae228a71db7aa2ede7fd7</code></p>
+      <p class="meta">It is signed by RoninDesignz, the earlier name of Iterum. Certificate SHA-256:</p>
+      <p class="hash"><code>64b38e5d03b526964bc89ff2fed3f643b7ce4a645040d5a90867a97db0ecbeb3</code></p>
+    </div>
+  </main>
+
+  <footer>&copy; 2026 Iterum, Cape Town. One more time. The cat and the theme are original artwork.</footer>
+</div>
+</body>
+</html>
